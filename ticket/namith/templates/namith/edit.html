@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Edit</title>
+</head>
+<body>
+
+<h2>Edit Record</h2>
+
+<form method="POST">
+    {% csrf_token %}
+
+    <label>Title:</label><br>
+    <input type="text" name="title" value="{{ item.title }}"><br><br>
+
+    <label>Category:</label><br>
+    <input type="text" name="category" value="{{ item.category }}"><br><br>
+
+    <button type="submit">Update</button>
+</form>
+
+<a href="/namiths/index/">Back</a>
+
+</body>
+</html>
